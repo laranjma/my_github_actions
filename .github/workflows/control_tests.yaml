@@ -20,4 +20,4 @@ jobs:
         run: |
           pytest
       - name: run flake9
-        uses: py-action/flake8@v2
+        uses: py-actions/flake8@v2
